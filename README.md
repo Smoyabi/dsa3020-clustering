@@ -111,10 +111,10 @@ Both algorithms produce identical cluster assignments on this dataset (Silhouett
 
 Beyond the base assignment requirements, this notebook includes:
 
-- 📈 **Silhouette Score** alongside the Elbow plot — a more rigorous metric that balances cohesion and separation, avoiding the subjectivity of reading an elbow
-- 🔪 **Automatic cut-line** on the dendrogram, computed from actual merge distances (not hardcoded)
-- 📊 **Cluster statistics table** — size, percentage of data, and average distance from centroid per cluster
-- 🎨 **Consistent, publication-quality style** — shared colour palette and formatting across all plots
+-  **Silhouette Score** alongside the Elbow plot — a more rigorous metric that balances cohesion and separation, avoiding the subjectivity of reading an elbow
+-  **Automatic cut-line** on the dendrogram, computed from actual merge distances (not hardcoded)
+-  **Cluster statistics table** — size, percentage of data, and average distance from centroid per cluster
+-  **Consistent, publication-quality style** — shared colour palette and formatting across all plots
 
 ---
 
@@ -122,7 +122,7 @@ Beyond the base assignment requirements, this notebook includes:
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/dsa3020-clustering.git
+git clone https://github.com/Smoyabi/dsa3020-clustering.git
 cd dsa3020-clustering
 ```
 
