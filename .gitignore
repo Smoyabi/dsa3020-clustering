@@ -35,6 +35,4 @@ desktop.ini
 *.swp
 *.swo
 
-# Output images (generated at runtime)
-assets/*.png
-assets/*.jpg
+
